@@ -43,20 +43,16 @@ The main preprocessing steps included:
 ## Data Transformation
 Several additional transformations were required to improve the analysis.
 
-Custom Columns
+### Custom Columns
 
 Created custom columns for:
 - Danceability Groups  
-20–30%  
-30–40%  
-...  
-90–100%  
 
-- Energy Groups  
-20–30%  
-30–40%  
-...  
-90–100%  
+<img width="1142" height="691" alt="Снимок экрана 2026-07-29 144836" src="https://github.com/user-attachments/assets/98b7823c-bc6b-4e90-9be8-be305a36bdb7" />
+
+- Energy Groups    
+
+<img width="1145" height="682" alt="Снимок экрана 2026-07-29 144956" src="https://github.com/user-attachments/assets/112170cb-100d-4987-9cb7-8a9beaba35bd" />
 
 Grouping continuous values into bins made it easier to identify trends in streaming performance.
 
